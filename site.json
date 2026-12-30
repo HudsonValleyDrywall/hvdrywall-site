@@ -1,0 +1,26 @@
+{
+  "phone": "(845) 202-7745",
+  "email": "hudsonvalleydrywall1@gmail.com",
+  "city": "Fishkill, NY",
+  "hours": "Normal business hours",
+  "serviceArea": "Hudson Valley, New York City, Long Island, Connecticut and New Jersey",
+  "formAccessKey": "PASTE-YOUR-WEB3FORMS-ACCESS-KEY-HERE",
+  "markets": [
+    "Office buildings",
+    "Retail stores",
+    "Restaurants",
+    "Banks",
+    "Fitness centers",
+    "Hotels and motels",
+    "Medical offices",
+    "Schools and universities",
+    "Government",
+    "Apartments and condominiums",
+    "Mixed use",
+    "Historic preservation",
+    "Libraries and museums",
+    "Theaters",
+    "Hospitals and nursing homes",
+    "Single family residential"
+  ]
+}

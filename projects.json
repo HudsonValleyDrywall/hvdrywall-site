@@ -1,0 +1,109 @@
+[
+  {
+    "title": "650 From Road",
+    "sector": "Office Building",
+    "scopes": [
+      "Metal framing",
+      "Drywall"
+    ],
+    "location": "",
+    "gc": "",
+    "year": "",
+    "size": "",
+    "summary": "",
+    "featured": true,
+    "images": [
+      "Images/Onyx 1.JPG"
+    ]
+  },
+  {
+    "title": "Jericho Plaza",
+    "sector": "Office Building",
+    "scopes": [
+      "Drywall",
+      "Acoustical ceilings"
+    ],
+    "location": "",
+    "gc": "",
+    "year": "",
+    "size": "",
+    "summary": "",
+    "featured": true,
+    "images": [
+      "Images/Downstairs Lobby 2.jpeg",
+      "Images/Downstairs Lobby 1.jpeg",
+      "Images/Elevators 1.jpeg",
+      "Images/Elevators 2.jpeg",
+      "Images/Lobby Desk.jpeg",
+      "Images/Gym.jpeg"
+    ]
+  },
+  {
+    "title": "Apple Bank",
+    "sector": "Bank",
+    "scopes": [
+      "Acoustical ceilings",
+      "Drywall"
+    ],
+    "location": "",
+    "gc": "",
+    "year": "",
+    "size": "",
+    "summary": "",
+    "featured": true,
+    "images": [
+      "Images/apple bank ceiling.JPG"
+    ]
+  },
+  {
+    "title": "110 Grill",
+    "sector": "Restaurant",
+    "scopes": [
+      "Drywall",
+      "Acoustical ceilings"
+    ],
+    "location": "",
+    "gc": "",
+    "year": "",
+    "size": "",
+    "summary": "",
+    "featured": true,
+    "images": [
+      "Images/110 Grill inside.jpeg"
+    ]
+  },
+  {
+    "title": "Alo Yoga",
+    "sector": "Retail Store",
+    "scopes": [
+      "Metal framing",
+      "Drywall"
+    ],
+    "location": "",
+    "gc": "",
+    "year": "",
+    "size": "",
+    "summary": "",
+    "featured": true,
+    "images": [
+      "Images/aloeyoga.jpeg"
+    ]
+  },
+  {
+    "title": "Tower Holdings Group",
+    "sector": "Commercial",
+    "scopes": [
+      "Metal framing",
+      "Drywall"
+    ],
+    "location": "",
+    "gc": "",
+    "year": "",
+    "size": "",
+    "summary": "",
+    "featured": true,
+    "images": [
+      "Images/Mont. outside.jpg"
+    ]
+  }
+]
